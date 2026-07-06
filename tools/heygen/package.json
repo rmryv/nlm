@@ -1,0 +1,16 @@
+{
+  "name": "heygen-browser-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ElevenLabs TTS + HeyGen web-interface video creation (no HeyGen API credits)",
+  "scripts": {
+    "doctor": "node src/doctor.mjs",
+    "tts": "node src/tts.mjs",
+    "video": "node src/create-video.mjs",
+    "pipeline": "node src/pipeline.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.56.1"
+  }
+}

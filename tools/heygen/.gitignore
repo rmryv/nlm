@@ -1,0 +1,9 @@
+# Secrets — never commit
+.env
+heygen-cookies.*
+heygen-state.json
+cookies.txt
+
+# Generated output
+output/
+node_modules/
